@@ -28,16 +28,7 @@ details summary{cursor:pointer;font-weight:600}.l{display:flex;gap:10px;padding:
 <main>
 <h1>🌸 Lộ trình HSK 4 🌸</h1>
 <div class="pet">
-<svg viewBox="0 0 120 108" aria-label="Chú chó con cổ vũ">
-<ellipse cx="60" cy="58" rx="42" ry="43" fill="#f4c27a" stroke="#5a3825" stroke-width="3"/>
-<g fill="#b97843" stroke="#5a3825" stroke-width="3"><path d="M32 20C10 14 2 46 10 66C18 80 30 62 34 40Z"/><path d="M88 20C110 14 118 46 110 66C102 80 90 62 86 40Z"/></g>
-<ellipse cx="60" cy="76" rx="24" ry="19" fill="#fff4e2"/>
-<g fill="#3b2418"><circle cx="43" cy="52" r="7"/><circle cx="77" cy="52" r="7"/><ellipse cx="60" cy="67" rx="8" ry="6"/></g>
-<g fill="#fff"><circle cx="45.5" cy="49.5" r="2.5"/><circle cx="79.5" cy="49.5" r="2.5"/></g>
-<path d="M53 83Q60 100 67 83Z" fill="#ff7f9f" stroke="#5a3825" stroke-width="2"/>
-<path d="M60 73v8M47 79q6 8 13 2q7 6 13-2" fill="none" stroke="#5a3825" stroke-width="3" stroke-linecap="round"/>
-<g fill="#ff9dbb" opacity=".8"><ellipse cx="31" cy="68" rx="7" ry="4.5"/><ellipse cx="89" cy="68" rx="7" ry="4.5"/></g>
-</svg>
+<svg viewBox="0 0 64 56" aria-label="Chú chó con cổ vũ"><ellipse cx="32" cy="31" rx="23" ry="21" fill="#fff" stroke="#d9a3b3" stroke-width="2"/><path d="M17 14 C8 11 2 22 4 34 C5 41 12 41 14 34 C15 27 17 21 22 15 C21 14 19 14 17 14Z" fill="#f7c3d2" stroke="#d9a3b3" stroke-width="2" stroke-linejoin="round"/><path d="M47 14 C56 11 62 22 60 34 C59 41 52 41 50 34 C49 27 47 21 42 15 C43 14 45 14 47 14Z" fill="#f7c3d2" stroke="#d9a3b3" stroke-width="2" stroke-linejoin="round"/><path d="M28 11 q4-4 5 0 q2-3 4 0" stroke="#f0b7c6" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="23" cy="30" r="3" fill="#3b2f33"/><circle cx="41" cy="30" r="3" fill="#3b2f33"/><circle cx="24" cy="29" r="1" fill="#fff"/><circle cx="42" cy="29" r="1" fill="#fff"/><ellipse cx="17" cy="38" rx="4" ry="2.6" fill="#f9b8c8"/><ellipse cx="47" cy="38" rx="4" ry="2.6" fill="#f9b8c8"/><ellipse cx="32" cy="35.500" rx="3" ry="2.2" fill="#3b2f33"/><path d="M29.500 43 Q32 49 34.500 43Z" fill="#f48fab"/><path d="M32 37.500 V40 M27 41 q2.500 4 5 -1 q2.500 5 5 1" stroke="#3b2f33" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <p id="say">加油! Mình học cùng bạn nhé 🎀</p>
 </div>
 <section>
@@ -106,5 +97,6 @@ $("exam").onchange=e=>{if(e.target.value){S.exam=e.target.value;save();render()}
 $("review").onchange=e=>{const v=Number(e.target.value);if(v>=0&&v<=8){S.review=v;save();render()}};
 render();
 </script>
+<script>(()=>{const s=document.querySelector('.pet svg').cloneNode(true);s.setAttribute('xmlns','http://www.w3.org/2000/svg');s.setAttribute('width','150');s.setAttribute('height','131');const u='data:image/svg+xml,'+encodeURIComponent(s.outerHTML);const add=(rel,href)=>{const l=document.createElement('link');l.rel=rel;l.href=href;document.head.appendChild(l)};add('icon',u);const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=c.height=180;const x=c.getContext('2d');x.fillStyle='#f9d3de';x.fillRect(0,0,180,180);x.drawImage(i,15,24,150,131);add('apple-touch-icon',c.toDataURL('image/png'))};i.src=u})()</script>
 </body>
 </html>
